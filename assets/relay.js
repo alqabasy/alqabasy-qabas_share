@@ -59,7 +59,7 @@ function render(){
   attachments=createAttachments({api,changed:()=>updateAction(),expired:unavailable});
   const shell=el('div','relay-layout'),intro=el('header','relay-intro');
   const balanceRequest=request.form.fields.some(isBalance);
-  intro.append(el('h1','',balanceRequest?'أرسل رصيد حسابنا لديك':'أرسل المعلومات المطلوبة'));
+  intro.append(el('h1','',balanceRequest?'أرسل رصيد حسابنا لديك':'بنراجع تعاملاتك'));
   shell.append(intro);
   const form=el('form','relay-form');form.noValidate=true;form.setAttribute('aria-label','نموذج الرد');
   const fields=el('fieldset','relay-fields'),controls=[];fields.append(el('legend','visually-hidden','المعلومات المطلوبة'));
