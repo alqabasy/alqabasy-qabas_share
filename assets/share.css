@@ -88,6 +88,7 @@ img { display: block; max-inline-size: 100%; }
 .share-footer {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
   gap: 0.5rem 1.5rem;
   margin-block-start: auto;
@@ -97,6 +98,8 @@ img { display: block; max-inline-size: 100%; }
 }
 .share-footer a { color: var(--forest); text-underline-offset: 0.2em; }
 .share-footer p { margin: 0; }
+.share-footer > a { white-space: nowrap; }
+.share-footer .footer-heart { color: #b83b45; }
 .file-view {
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto;
