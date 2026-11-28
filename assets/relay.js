@@ -60,11 +60,6 @@ function render(){
   const shell=el('div','relay-layout'),intro=el('header','relay-intro');
   const balanceRequest=request.form.fields.some(isBalance);
   intro.append(el('h1','',balanceRequest?'أرسل رصيد حسابنا لديك':'أرسل المعلومات المطلوبة'));
-  if(!balanceRequest&&(request.title||request.form.title))intro.append(el('p','relay-context',request.title||request.form.title));
-  intro.append(el('p','relay-description',balanceRequest?'من فضلك، اكتب الرصيد الموجود في حساباتك في الحقل أدناه.':'من فضلك، أدخل إجاباتك في الحقول أدناه ثم اضغط إرسال الرد.'));
-  if(request.instructions)intro.append(el('p','relay-description',request.instructions));
-  intro.append(el('p','relay-requirements',request.allowPartial?'يمكنك إرسال ما يتوفر لديك من إجابات أو مرفقات؛ يكفي إدخال إجابة واحدة أو إضافة مرفق.':'أكمل الحقول المميزة بكلمة «مطلوب» قبل الإرسال.'));
-  if(request.expiresAt&&!Number.isNaN(Date.parse(request.expiresAt)))intro.append(el('p','relay-deadline',`آخر موعد لإرسال الرد: ${new Intl.DateTimeFormat('ar-EG',{dateStyle:'medium'}).format(new Date(request.expiresAt))}`));
   shell.append(intro);
   const form=el('form','relay-form');form.noValidate=true;form.setAttribute('aria-label','نموذج الرد');
   const fields=el('fieldset','relay-fields'),controls=[];fields.append(el('legend','visually-hidden','المعلومات المطلوبة'));
