@@ -63,3 +63,14 @@ textarea.relay-input{min-block-size:7rem;resize:vertical}
 .relay-file-errors{white-space:pre-line}
 
 @media(max-width:24rem){.relay-files{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Separate request context from editable answers. */
+.relay-context,.relay-deadline{padding:.75rem 1rem;background:#e9eee7;border-radius:.5rem;overflow-wrap:anywhere}
+.relay-requirements{font-size:.9rem;color:var(--forest);line-height:1.8}
+.relay-input{border-width:2px;cursor:text;caret-color:var(--forest)}
+select.relay-input{cursor:pointer}
+.relay-input:focus{border-color:var(--forest);outline:3px solid #b8cdbb;outline-offset:2px}
+.relay-input:disabled{background:#e9eee7;cursor:default}
+.relay-page .relay-actions .button{background:var(--forest);color:#fff;border:2px solid var(--forest);font-weight:600}
+.relay-page .relay-actions .button:disabled{opacity:1;background:#dce4da;color:#344a39;border-color:#a2b19f}
+.relay-page .share-footer{display:grid;gap:.25rem;color:var(--muted)}
